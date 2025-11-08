@@ -52,5 +52,10 @@ public class Main {
                 + friguia.maxPenguinSwimmingDepth() + " meters");
 
         friguia.displayNumberOfAquaticsByType();
+
+        //hsjygshjkdhdfhkqmslkhdjq
+        //dmlksjfhjgskhjlx
+        //dskf,jhukge
+        friguia.addAquaticAnimal(peng1)
     }
 }
