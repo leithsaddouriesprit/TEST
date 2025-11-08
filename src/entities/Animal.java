@@ -50,4 +50,6 @@ public class Animal {
     public void setMammal(boolean mammal) {
         isMammal = mammal;
     }
+//t vhbik
+
 }
